@@ -1,4 +1,4 @@
 # HPC-Bio
 Practicas HPC-BIO
 
-Actualizado al año 2024
+Actualizado al año 2025
