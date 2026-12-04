@@ -1,1 +1,3 @@
 Hola. Soy el nuevo fichero de diciembre de 2026.
+Estoy haciendo cambios para versionar.
+Y ahora escribo mas.
